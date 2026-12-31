@@ -50,27 +50,28 @@ PALETA_DIAS = (
     "#5F3DC4",
     "#A61E4D",
 )
+# Paleta de grises neutros (R = G = B) para que el estilo «gris» sea monocromo real.
 PALETA_GRIS = (
-    "#1F2933",
-    "#5C6773",
-    "#2F3A44",
-    "#6B7480",
-    "#111827",
-    "#4B5563",
-    "#374151",
-    "#59636E",
+    "#222222",
+    "#666666",
+    "#3A3A3A",
+    "#7A7A7A",
+    "#111111",
+    "#555555",
+    "#4A4A4A",
+    "#707070",
 )
 COLOR_ACENTO = PALETA_DIAS[0]
 COLOR_ACENTO_GRIS = PALETA_GRIS[0]
 COLOR_TINTA = "#14213D"
-COLOR_TINTA_GRIS = "#111827"
+COLOR_TINTA_GRIS = "#111111"
 ATRIBUCION_OSM = "© OpenStreetMap contributors"
 
 _NAVY_RGB = (20, 33, 61)
-_TINTA_GRIS_RGB = (17, 24, 39)
+_TINTA_GRIS_RGB = (17, 17, 17)
 _TINTA_RGB = (38, 43, 56)
 _BORDE_RGB = (217, 210, 197)
-_BORDE_GRIS_RGB = (212, 212, 216)
+_BORDE_GRIS_RGB = (212, 212, 212)
 _MAX_LAT_MERCATOR = 85.05112878
 _ZOOM_MAX = 16
 _ZOOM_MIN_NORMAL = 3
@@ -708,7 +709,7 @@ def _pintar_png(
     _fondo, _rejilla, borde_rgb = _colores_colores(estilo)
 
     if teselas.modo == "teselas":
-        lienzo = Image.new("RGB", (ancho, alto), (233, 237, 240) if estilo == "color" else (236, 236, 238))
+        lienzo = Image.new("RGB", (ancho, alto), (233, 237, 240) if estilo == "color" else (236, 236, 236))
         n = 2 ** encuadre.zoom
         tam = 256.0 * encuadre.escala
         lado = max(1, int(round(tam)))
@@ -762,7 +763,7 @@ def _pintar_png(
                 radio = marcador["radio"]
                 dibujo.ellipse(
                     [cx - radio + 2, cy - radio + 4, cx + radio + 2, cy + radio + 4],
-                    fill=(15, 23, 42, 80),
+                    fill=(20, 20, 20, 80),
                 )
                 dibujo.ellipse([cx - radio, cy - radio, cx + radio, cy + radio], fill=(255, 255, 255, 255))
                 r_interno = radio - borde
@@ -857,7 +858,7 @@ def _pintar_png(
         (x_atr + relleno_x - caja_atr[0], y_atr + relleno_y - caja_atr[1]),
         texto_atribucion,
         font=fuente_atribucion,
-        fill=(*_TINTA_RGB, 255),
+        fill=(*(_TINTA_GRIS_RGB if estilo == "gris" else _TINTA_RGB), 255),
     )
 
     # Norte
@@ -942,7 +943,7 @@ def _svg_marcadores(encuadre: _Encuadre, marcadores: list[dict[str, Any]], etiqu
         tam_fuente = radio * 1.06
         partes.append("<g>")
         partes.append(
-            f'<circle cx="{_f(cx + 2)}" cy="{_f(cy + 4)}" r="{radio}" fill="#0F172A" fill-opacity="0.3"/>'
+            f'<circle cx="{_f(cx + 2)}" cy="{_f(cy + 4)}" r="{radio}" fill="#141414" fill-opacity="0.3"/>'
         )
         partes.append(f'<circle cx="{_f(cx)}" cy="{_f(cy)}" r="{radio}" fill="#FFFFFF"/>')
         partes.append(f'<circle cx="{_f(cx)}" cy="{_f(cy)}" r="{r_interno}" fill="{marcador["color"]}"/>')
@@ -971,7 +972,7 @@ def _svg_etiquetas(
     alto_caja = tam * 1.12 + 2 * relleno_y
     margen_seguridad = 7 * u
     tinta = COLOR_TINTA_GRIS if estilo == "gris" else COLOR_TINTA
-    borde = "#D4D4D8" if estilo == "gris" else "#D9D2C5"
+    borde = "#D4D4D4" if estilo == "gris" else "#D9D2C5"
     partes: list[str] = ['<g class="etiquetas">']
     for marcador in marcadores:
         radio = marcador["radio"]
@@ -1011,7 +1012,7 @@ def _svg_escala(encuadre: _Encuadre, estilo: str) -> list[str]:
     y_barra = y_caja + alto_caja - 15 * u
     grosor = escala["grosor"]
     tinta = COLOR_TINTA_GRIS if estilo == "gris" else COLOR_TINTA
-    borde = "#D4D4D8" if estilo == "gris" else "#D9D2C5"
+    borde = "#D4D4D4" if estilo == "gris" else "#D9D2C5"
     partes = [
         "<g>",
         f'<rect x="{_f(x_caja)}" y="{_f(y_caja)}" width="{_f(ancho_caja)}" height="{_f(alto_caja)}" '
@@ -1043,11 +1044,12 @@ def _svg_atribucion(encuadre: _Encuadre, modo: str, estilo: str) -> list[str]:
     alto_atr = tam_atr * 0.95
     x_atr = encuadre.ancho - margen - ancho_atr - 2 * relleno_x
     y_atr = encuadre.alto - margen - alto_atr - 2 * relleno_y
+    tinta = "#333333" if estilo == "gris" else "#262B38"
     return [
         f'<rect x="{_f(x_atr)}" y="{_f(y_atr)}" width="{_f(ancho_atr + 2 * relleno_x)}" '
         f'height="{_f(alto_atr + 2 * relleno_y)}" rx="{_f(9 * u)}" fill="#FFFFFF" fill-opacity="0.93"/>',
         f'<text x="{_f(x_atr + relleno_x)}" y="{_f(y_atr + relleno_y + tam_atr * 0.8)}" font-family="{_FUENTE_SVG}" '
-        f'font-size="{tam_atr}" fill="#262B38">{html.escape(texto_atribucion)}</text>',
+        f'font-size="{tam_atr}" fill="{tinta}">{html.escape(texto_atribucion)}</text>',
     ]
 
 
@@ -1055,7 +1057,7 @@ def _svg_norte(encuadre: _Encuadre, estilo: str) -> list[str]:
     u = encuadre.u
     margen = int(round(26 * u))
     tinta = COLOR_TINTA_GRIS if estilo == "gris" else COLOR_TINTA
-    borde = "#D4D4D8" if estilo == "gris" else "#D9D2C5"
+    borde = "#D4D4D4" if estilo == "gris" else "#D9D2C5"
     r_norte = max(15, int(round(23 * u)))
     cx_norte = encuadre.ancho - margen - r_norte
     cy_norte = margen + r_norte
@@ -1088,7 +1090,7 @@ def _pintar_svg(
         n = 2 ** encuadre.zoom
         tam = 256.0 * encuadre.escala
         lado = int(round(tam))
-        fondo = "#E9EDF0" if estilo == "color" else "#ECECEE"
+        fondo = "#E9EDF0" if estilo == "color" else "#ECECEC"
         partes.append(f'<rect width="{ancho}" height="{alto}" fill="{fondo}"/>')
         partes.append('<g class="teselas">')
         for tx, ty in teselas.crudas:
@@ -1106,7 +1108,7 @@ def _pintar_svg(
     else:
         _fondo, rejilla, _borde = _colores_colores(estilo)
         fondo_hex = "#F4F4F5" if estilo == "gris" else "#F7F3EB"
-        rejilla_hex = "#E2E2E6" if estilo == "gris" else "#E8E0D2"
+        rejilla_hex = "#E2E2E2" if estilo == "gris" else "#E8E0D2"
         partes.append(f'<rect width="{ancho}" height="{alto}" fill="{fondo_hex}"/>')
         paso = max(48, int(round(92 * u)))
         partes.append(f'<g stroke="{rejilla_hex}" stroke-width="1" fill="none">')

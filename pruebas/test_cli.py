@@ -354,7 +354,7 @@ def test_cli_mapa_capa_base_etiquetas_y_estilo(tmp_path, monkeypatch, capsys):
     assert [p["id"] for p in datos["proyeccion"]["paradas"]] == ["parada-1", "parada-2", "parada-3"]
     contenido = salida.read_text(encoding="utf-8")
     assert "<polyline" not in contenido and '<g class="paradas"' not in contenido
-    assert "#111827" in contenido  # tinta del estilo gris en escala/norte
+    assert "#111111" in contenido  # tinta del estilo gris en escala/norte
     assert "#D9480F" not in contenido  # sin colores de la paleta a color
 
     # Mapa completo con etiquetas de nombre y estilo gris

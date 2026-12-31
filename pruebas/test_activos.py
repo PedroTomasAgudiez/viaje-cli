@@ -165,7 +165,7 @@ def test_estilo_gris_y_enlaces_por_perfil(tmp_path):
     assert datos["estilo"] == "gris"
     assert datos["colores"]["paleta"] == list(PALETA_GRIS)
     assert datos["colores"]["acento"] == PALETA_GRIS[0]
-    assert datos["colores"]["tinta"] == "#111827"
+    assert datos["colores"]["tinta"] == "#111111"
     assert datos["colores"]["por_dia"] == {"1": PALETA_GRIS[0]}
     assert {p["color"] for p in datos["paradas"]} == {PALETA_GRIS[0]}
     assert {d["color"] for d in datos["dias"]} == {PALETA_GRIS[0]}

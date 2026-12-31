@@ -250,7 +250,7 @@ Los tramos con `estado: "recto"` son los que no se pudieron calcular: no suman e
 - **Numeración global:** una parada conserva su `indice` en el mapa general, en el de su día, en el suyo propio y en las rutas transparentes. Si el viaje tiene tres paradas y el día 2 empieza en la parada 3, su mapa de día mostrará «3» y «4», no «1» y «2».
 - **Colores:** si el viaje tiene más de un día, cada día usa su color de la paleta y los marcadores de sus paradas usan el mismo color. En viajes de un día todo usa el color de acento. Las paletas son:
   - color: `#D9480F`, `#1971C2`, `#2B8A3E`, `#9C36B5`, `#C2255C`, `#0C8599`, `#5F3DC4`, `#A61E4D` (acento `#D9480F`).
-  - gris: `#1F2933`, `#5C6773`, `#2F3A44`, `#6B7480`, `#111827`, `#4B5563`, `#374151`, `#59636E` (acento `#1F2933`).
+  - gris: `#222222`, `#666666`, `#3A3A3A`, `#7A7A7A`, `#111111`, `#555555`, `#4A4A4A`, `#707070` (acento `#222222`; grises neutros, sin tinte de color).
 - **PNG:** imagen RGB con texto rasterizado (marcadores, etiquetas, escala y atribución). Se puede usar en cualquier compositor.
 - **SVG:** mismo encuadre y estilo; las teselas van incrustadas como `data:image/png;base64,...` en `xlink:href` (en gris se incrustan ya convertidas a escala de grises) y la ruta, marcadores, etiquetas, escala, norte y atribución son vectores. No contiene enlaces externos ni `id`s que colisionen al incrustar varios SVG en el mismo HTML. Es XML válido y autocontenido.
 - **Teselas:** se leen de la caché o se descargan con un máximo de dos peticiones simultáneas; cada tesela se reintenta hasta tres veces. Si alguna falla, el mapa completo pasa a modo esquemático para no dejar huecos. Generar una capa base justo después de su mapa completo reutiliza las teselas de la caché.
