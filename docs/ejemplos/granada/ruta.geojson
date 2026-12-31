@@ -1,0 +1,625 @@
+{
+  "type": "FeatureCollection",
+  "name": "Granada en 2 días",
+  "estilo": "color",
+  "atribucion": "© OpenStreetMap contributors",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.58811,
+          37.176055
+        ]
+      },
+      "properties": {
+        "tipo": "parada",
+        "id": "alhambra",
+        "indice": 1,
+        "nombre": "Alhambra",
+        "dia": 1,
+        "categoria": "Monumento",
+        "llegada": "09:00",
+        "salida": "13:00",
+        "color": "#D9480F",
+        "enlaces": {
+          "osm": "https://www.openstreetmap.org/?mlat=37.176055&mlon=-3.588110#map=17/37.176055/-3.588110",
+          "google_maps": "https://www.google.com/maps/search/?api=1&query=37.176055%2C-3.588110"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.592662,
+          37.181041
+        ]
+      },
+      "properties": {
+        "tipo": "parada",
+        "id": "mirador-san-nicolas",
+        "indice": 2,
+        "nombre": "Mirador de San Nicolás",
+        "dia": 1,
+        "categoria": "Mirador",
+        "llegada": "13:45",
+        "salida": "14:30",
+        "color": "#D9480F",
+        "enlaces": {
+          "osm": "https://www.openstreetmap.org/?mlat=37.181041&mlon=-3.592662#map=17/37.181041/-3.592662",
+          "google_maps": "https://www.google.com/maps/search/?api=1&query=37.181041%2C-3.592662"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.599214,
+          37.17646
+        ]
+      },
+      "properties": {
+        "tipo": "parada",
+        "id": "catedral",
+        "indice": 3,
+        "nombre": "Catedral de Granada",
+        "dia": 1,
+        "categoria": "Monumento",
+        "llegada": "15:00",
+        "salida": "16:15",
+        "color": "#D9480F",
+        "enlaces": {
+          "osm": "https://www.openstreetmap.org/?mlat=37.176460&mlon=-3.599214#map=17/37.176460/-3.599214",
+          "google_maps": "https://www.google.com/maps/search/?api=1&query=37.176460%2C-3.599214"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.604618,
+          37.179174
+        ]
+      },
+      "properties": {
+        "tipo": "parada",
+        "id": "san-jeronimo",
+        "indice": 4,
+        "nombre": "Monasterio de San Jerónimo",
+        "dia": 2,
+        "categoria": "Monumento",
+        "llegada": "10:00",
+        "salida": "11:15",
+        "color": "#1971C2",
+        "enlaces": {
+          "osm": "https://www.openstreetmap.org/?mlat=37.179174&mlon=-3.604618#map=17/37.179174/-3.604618",
+          "google_maps": "https://www.google.com/maps/search/?api=1&query=37.179174%2C-3.604618"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.605758,
+          37.162701
+        ]
+      },
+      "properties": {
+        "tipo": "parada",
+        "id": "parque-ciencias",
+        "indice": 5,
+        "nombre": "Parque de las Ciencias",
+        "dia": 2,
+        "categoria": "Museo",
+        "llegada": "12:00",
+        "salida": "15:00",
+        "color": "#1971C2",
+        "enlaces": {
+          "osm": "https://www.openstreetmap.org/?mlat=37.162701&mlon=-3.605758#map=17/37.162701/-3.605758",
+          "google_maps": "https://www.google.com/maps/search/?api=1&query=37.162701%2C-3.605758"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.58811,
+            37.176055
+          ],
+          [
+            -3.588691,
+            37.175447
+          ],
+          [
+            -3.588512,
+            37.175163
+          ],
+          [
+            -3.589755,
+            37.175832
+          ],
+          [
+            -3.589915,
+            37.175743
+          ],
+          [
+            -3.590512,
+            37.175945
+          ],
+          [
+            -3.590963,
+            37.175915
+          ],
+          [
+            -3.591755,
+            37.17611
+          ],
+          [
+            -3.593012,
+            37.176019
+          ],
+          [
+            -3.593902,
+            37.176146
+          ],
+          [
+            -3.593883,
+            37.17634
+          ],
+          [
+            -3.594567,
+            37.176563
+          ],
+          [
+            -3.594633,
+            37.176817
+          ],
+          [
+            -3.594557,
+            37.177098
+          ],
+          [
+            -3.595213,
+            37.177649
+          ],
+          [
+            -3.594627,
+            37.177942
+          ],
+          [
+            -3.594668,
+            37.178223
+          ],
+          [
+            -3.594478,
+            37.178416
+          ],
+          [
+            -3.59462,
+            37.178509
+          ],
+          [
+            -3.593632,
+            37.179208
+          ],
+          [
+            -3.593705,
+            37.179341
+          ],
+          [
+            -3.59357,
+            37.179372
+          ],
+          [
+            -3.593996,
+            37.180385
+          ],
+          [
+            -3.593865,
+            37.180395
+          ],
+          [
+            -3.593853,
+            37.180746
+          ],
+          [
+            -3.593747,
+            37.180746
+          ],
+          [
+            -3.593708,
+            37.180937
+          ],
+          [
+            -3.59313,
+            37.180834
+          ],
+          [
+            -3.593081,
+            37.180947
+          ],
+          [
+            -3.592925,
+            37.180976
+          ],
+          [
+            -3.592931,
+            37.181187
+          ],
+          [
+            -3.592763,
+            37.181218
+          ],
+          [
+            -3.592921,
+            37.181173
+          ],
+          [
+            -3.592907,
+            37.181008
+          ],
+          [
+            -3.592662,
+            37.181041
+          ]
+        ]
+      },
+      "properties": {
+        "tipo": "tramo",
+        "dia": 1,
+        "desde": "alhambra",
+        "hasta": "mirador-san-nicolas",
+        "desde_indice": 1,
+        "hasta_indice": 2,
+        "desde_nombre": "Alhambra",
+        "hasta_nombre": "Mirador de San Nicolás",
+        "perfil": "a_pie",
+        "estado": "ok",
+        "distancia_m": 1484.5,
+        "duracion_s": 1187.4,
+        "fuente": "cache",
+        "color": "#D9480F",
+        "enlaces": {
+          "osm": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=37.176055%2C-3.588110%3B37.181041%2C-3.592662",
+          "google_maps": "https://www.google.com/maps/dir/?api=1&origin=37.176055%2C-3.588110&destination=37.181041%2C-3.592662&travelmode=walking"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.592662,
+            37.181041
+          ],
+          [
+            -3.592907,
+            37.181008
+          ],
+          [
+            -3.592921,
+            37.181173
+          ],
+          [
+            -3.592787,
+            37.181217
+          ],
+          [
+            -3.592931,
+            37.181187
+          ],
+          [
+            -3.592925,
+            37.180976
+          ],
+          [
+            -3.593081,
+            37.180947
+          ],
+          [
+            -3.59313,
+            37.180834
+          ],
+          [
+            -3.593708,
+            37.180937
+          ],
+          [
+            -3.593747,
+            37.180746
+          ],
+          [
+            -3.593853,
+            37.180746
+          ],
+          [
+            -3.593865,
+            37.180395
+          ],
+          [
+            -3.593996,
+            37.180385
+          ],
+          [
+            -3.593848,
+            37.18
+          ],
+          [
+            -3.594782,
+            37.179468
+          ],
+          [
+            -3.595084,
+            37.178621
+          ],
+          [
+            -3.596224,
+            37.178059
+          ],
+          [
+            -3.596215,
+            37.177991
+          ],
+          [
+            -3.598404,
+            37.177476
+          ],
+          [
+            -3.599084,
+            37.177034
+          ],
+          [
+            -3.599214,
+            37.17646
+          ]
+        ]
+      },
+      "properties": {
+        "tipo": "tramo",
+        "dia": 1,
+        "desde": "mirador-san-nicolas",
+        "hasta": "catedral",
+        "desde_indice": 2,
+        "hasta_indice": 3,
+        "desde_nombre": "Mirador de San Nicolás",
+        "hasta_nombre": "Catedral de Granada",
+        "perfil": "a_pie",
+        "estado": "ok",
+        "distancia_m": 982.8,
+        "duracion_s": 788.1,
+        "fuente": "cache",
+        "color": "#D9480F",
+        "enlaces": {
+          "osm": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=37.181041%2C-3.592662%3B37.176460%2C-3.599214",
+          "google_maps": "https://www.google.com/maps/dir/?api=1&origin=37.181041%2C-3.592662&destination=37.176460%2C-3.599214&travelmode=walking"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.604618,
+            37.179174
+          ],
+          [
+            -3.60434,
+            37.179627
+          ],
+          [
+            -3.603488,
+            37.179202
+          ],
+          [
+            -3.603996,
+            37.178458
+          ],
+          [
+            -3.604585,
+            37.178039
+          ],
+          [
+            -3.604512,
+            37.177943
+          ],
+          [
+            -3.60575,
+            37.177123
+          ],
+          [
+            -3.605697,
+            37.177085
+          ],
+          [
+            -3.606949,
+            37.175716
+          ],
+          [
+            -3.60701,
+            37.175622
+          ],
+          [
+            -3.606188,
+            37.174214
+          ],
+          [
+            -3.606881,
+            37.173915
+          ],
+          [
+            -3.606784,
+            37.173756
+          ],
+          [
+            -3.606941,
+            37.173694
+          ],
+          [
+            -3.606862,
+            37.173571
+          ],
+          [
+            -3.60756,
+            37.173285
+          ],
+          [
+            -3.606363,
+            37.171302
+          ],
+          [
+            -3.606635,
+            37.171196
+          ],
+          [
+            -3.606553,
+            37.171059
+          ],
+          [
+            -3.607457,
+            37.170394
+          ],
+          [
+            -3.607694,
+            37.170335
+          ],
+          [
+            -3.607661,
+            37.170281
+          ],
+          [
+            -3.60947,
+            37.168929
+          ],
+          [
+            -3.609511,
+            37.168129
+          ],
+          [
+            -3.609647,
+            37.168044
+          ],
+          [
+            -3.609456,
+            37.164706
+          ],
+          [
+            -3.609208,
+            37.164718
+          ],
+          [
+            -3.608803,
+            37.163695
+          ],
+          [
+            -3.608634,
+            37.163501
+          ],
+          [
+            -3.608516,
+            37.16354
+          ],
+          [
+            -3.608421,
+            37.163412
+          ],
+          [
+            -3.608505,
+            37.163327
+          ],
+          [
+            -3.608331,
+            37.163116
+          ],
+          [
+            -3.608225,
+            37.163168
+          ],
+          [
+            -3.608156,
+            37.163047
+          ],
+          [
+            -3.607544,
+            37.162718
+          ],
+          [
+            -3.60789,
+            37.16293
+          ],
+          [
+            -3.606299,
+            37.163745
+          ],
+          [
+            -3.606135,
+            37.163468
+          ],
+          [
+            -3.606028,
+            37.163516
+          ],
+          [
+            -3.605791,
+            37.163058
+          ],
+          [
+            -3.605649,
+            37.162978
+          ],
+          [
+            -3.605412,
+            37.162996
+          ],
+          [
+            -3.605332,
+            37.162636
+          ],
+          [
+            -3.605518,
+            37.16252
+          ],
+          [
+            -3.605758,
+            37.162701
+          ]
+        ]
+      },
+      "properties": {
+        "tipo": "tramo",
+        "dia": 2,
+        "desde": "san-jeronimo",
+        "hasta": "parque-ciencias",
+        "desde_indice": 4,
+        "hasta_indice": 5,
+        "desde_nombre": "Monasterio de San Jerónimo",
+        "hasta_nombre": "Parque de las Ciencias",
+        "perfil": "a_pie",
+        "estado": "ok",
+        "distancia_m": 2934.4,
+        "duracion_s": 2350.2,
+        "fuente": "cache",
+        "color": "#1971C2",
+        "enlaces": {
+          "osm": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=37.179174%2C-3.604618%3B37.162701%2C-3.605758",
+          "google_maps": "https://www.google.com/maps/dir/?api=1&origin=37.179174%2C-3.604618&destination=37.162701%2C-3.605758&travelmode=walking"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "version": 1,
+  "generado": "2026-12-31T22:15:54+00:00",
+  "titulo": "Granada en 2 días",
+  "perfil": "a_pie",
+  "estilo": "color",
+  "etiquetas": "numeros",
+  "datos": "datos.json",
+  "geojson": "ruta.geojson",
+  "extras": [
+    "rutas",
+    "capas"
+  ],
+  "mapas": [
+    {
+      "archivo": "mapas/mapa-viaje.png",
+      "formato": "png",
+      "ambito": "viaje",
+      "nombre": "mapa-viaje",
+      "capa": "completa",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 15,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1050.92,
+            "y": 377.6
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 944.85,
+            "y": 231.78
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 792.18,
+            "y": 365.76
+          },
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 666.26,
+            "y": 286.39
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 639.7,
+            "y": 768.1
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral",
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 3,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-viaje-base.png",
+      "formato": "png",
+      "ambito": "viaje",
+      "nombre": "mapa-viaje-base",
+      "capa": "base",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 15,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1050.92,
+            "y": 377.6
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 944.85,
+            "y": 231.78
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 792.18,
+            "y": 365.76
+          },
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 666.26,
+            "y": 286.39
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 639.7,
+            "y": 768.1
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral",
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 0,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-viaje.svg",
+      "formato": "svg",
+      "ambito": "viaje",
+      "nombre": "mapa-viaje",
+      "capa": "completa",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 15,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1050.92,
+            "y": 377.6
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 944.85,
+            "y": 231.78
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 792.18,
+            "y": 365.76
+          },
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 666.26,
+            "y": 286.39
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 639.7,
+            "y": 768.1
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral",
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 3,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-viaje-base.svg",
+      "formato": "svg",
+      "ambito": "viaje",
+      "nombre": "mapa-viaje-base",
+      "capa": "base",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 15,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1050.92,
+            "y": 377.6
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 944.85,
+            "y": 231.78
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 792.18,
+            "y": 365.76
+          },
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 666.26,
+            "y": 286.39
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 639.7,
+            "y": 768.1
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral",
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 0,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-dia-1.png",
+      "formato": "png",
+      "ambito": "dia:1",
+      "nombre": "mapa-dia-1",
+      "capa": "completa",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 16,
+      "proyeccion": {
+        "zoom": 16,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1058.74,
+            "y": 624.91
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 846.6,
+            "y": 333.27
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 541.26,
+            "y": 601.22
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral"
+      ],
+      "tramos": 2,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-dia-1-base.png",
+      "formato": "png",
+      "ambito": "dia:1",
+      "nombre": "mapa-dia-1-base",
+      "capa": "base",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 16,
+      "proyeccion": {
+        "zoom": 16,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1058.74,
+            "y": 624.91
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 846.6,
+            "y": 333.27
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 541.26,
+            "y": 601.22
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral"
+      ],
+      "tramos": 0,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-dia-1.svg",
+      "formato": "svg",
+      "ambito": "dia:1",
+      "nombre": "mapa-dia-1",
+      "capa": "completa",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 16,
+      "proyeccion": {
+        "zoom": 16,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1058.74,
+            "y": 624.91
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 846.6,
+            "y": 333.27
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 541.26,
+            "y": 601.22
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral"
+      ],
+      "tramos": 2,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-dia-1-base.svg",
+      "formato": "svg",
+      "ambito": "dia:1",
+      "nombre": "mapa-dia-1-base",
+      "capa": "base",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 16,
+      "proyeccion": {
+        "zoom": 16,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1058.74,
+            "y": 624.91
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 846.6,
+            "y": 333.27
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 541.26,
+            "y": 601.22
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral"
+      ],
+      "tramos": 0,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-dia-2.png",
+      "formato": "png",
+      "ambito": "dia:2",
+      "nombre": "mapa-dia-2",
+      "capa": "completa",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 15,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 845.43,
+            "y": 263.12
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 818.86,
+            "y": 744.84
+          }
+        ]
+      },
+      "paradas": [
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 1,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-dia-2-base.png",
+      "formato": "png",
+      "ambito": "dia:2",
+      "nombre": "mapa-dia-2-base",
+      "capa": "base",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 15,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 845.43,
+            "y": 263.12
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 818.86,
+            "y": 744.84
+          }
+        ]
+      },
+      "paradas": [
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 0,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-dia-2.svg",
+      "formato": "svg",
+      "ambito": "dia:2",
+      "nombre": "mapa-dia-2",
+      "capa": "completa",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 15,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 845.43,
+            "y": 263.12
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 818.86,
+            "y": 744.84
+          }
+        ]
+      },
+      "paradas": [
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 1,
+      "avisos": []
+    },
+    {
+      "archivo": "mapas/mapa-dia-2-base.svg",
+      "formato": "svg",
+      "ambito": "dia:2",
+      "nombre": "mapa-dia-2-base",
+      "capa": "base",
+      "ancho": 1600,
+      "alto": 1000,
+      "modo": "teselas",
+      "zoom": 15,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 845.43,
+            "y": 263.12
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 818.86,
+            "y": 744.84
+          }
+        ]
+      },
+      "paradas": [
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 0,
+      "avisos": []
+    }
+  ],
+  "rutas": [
+    {
+      "archivo": "rutas/ruta-viaje.svg",
+      "formato": "svg",
+      "tipo": "ruta",
+      "ambito": "viaje",
+      "nombre": "ruta-viaje",
+      "ancho": 1600,
+      "alto": 1000,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1050.92,
+            "y": 377.6
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 944.85,
+            "y": 231.78
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 792.18,
+            "y": 365.76
+          },
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 666.26,
+            "y": 286.39
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 639.7,
+            "y": 768.1
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral",
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 3,
+      "avisos": []
+    },
+    {
+      "archivo": "rutas/ruta-dia-1.svg",
+      "formato": "svg",
+      "tipo": "ruta",
+      "ambito": "dia:1",
+      "nombre": "ruta-dia-1",
+      "ancho": 1600,
+      "alto": 1000,
+      "proyeccion": {
+        "zoom": 16,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "alhambra",
+            "indice": 1,
+            "x": 1058.74,
+            "y": 624.91
+          },
+          {
+            "id": "mirador-san-nicolas",
+            "indice": 2,
+            "x": 846.6,
+            "y": 333.27
+          },
+          {
+            "id": "catedral",
+            "indice": 3,
+            "x": 541.26,
+            "y": 601.22
+          }
+        ]
+      },
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral"
+      ],
+      "tramos": 2,
+      "avisos": []
+    },
+    {
+      "archivo": "rutas/ruta-dia-2.svg",
+      "formato": "svg",
+      "tipo": "ruta",
+      "ambito": "dia:2",
+      "nombre": "ruta-dia-2",
+      "ancho": 1600,
+      "alto": 1000,
+      "proyeccion": {
+        "zoom": 15,
+        "escala": 1.0,
+        "paradas": [
+          {
+            "id": "san-jeronimo",
+            "indice": 4,
+            "x": 845.43,
+            "y": 263.12
+          },
+          {
+            "id": "parque-ciencias",
+            "indice": 5,
+            "x": 818.86,
+            "y": 744.84
+          }
+        ]
+      },
+      "paradas": [
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "tramos": 1,
+      "avisos": []
+    }
+  ],
+  "colores": {
+    "acento": "#D9480F",
+    "tinta": "#14213D",
+    "paleta": [
+      "#D9480F",
+      "#1971C2",
+      "#2B8A3E",
+      "#9C36B5",
+      "#C2255C",
+      "#0C8599",
+      "#5F3DC4",
+      "#A61E4D"
+    ],
+    "por_dia": {
+      "1": "#D9480F",
+      "2": "#1971C2"
+    }
+  },
+  "atribucion": {
+    "mapas": "© OpenStreetMap contributors",
+    "rutas": "OSRM / OpenStreetMap",
+    "geocodificacion": "Nominatim / OpenStreetMap",
+    "licencia_datos": "OpenStreetMap contributors, ODbL 1.0"
+  },
+  "avisos": []
+}

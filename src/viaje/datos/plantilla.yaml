@@ -1,0 +1,146 @@
+# Datos de viaje para viaje-cli: la herramienta genera los assets (mapas, rutas y datos)
+# y la maquetación del PDF queda en manos de la IA o de quien diseñe el documento.
+# Las paradas de ejemplo están en Granada: sustitúyelas por las de tu viaje.
+# Documentación completa: docs/guia-viaje.md · Esquema: `viaje esquema`
+
+version: 1
+titulo: "__TITULO__"
+subtitulo: "Dos días a pie por la ciudad nazarí"
+descripcion: >-
+  Una escapada de fin de semana para recorrer Granada sin prisas: la Alhambra,
+  los miradores del Albaicín, el centro histórico y una mañana de ciencia
+  junto al río Genil. Las distancias y tiempos se calculan automáticamente
+  a pie entre paradas consecutivas.
+
+zona: "Granada, España"
+fechas:
+  inicio: 2027-04-10
+  fin: 2027-04-11
+perfil: __PERFIL__
+viajeros: 2
+moneda: EUR
+
+paradas:
+  - id: alhambra
+    nombre: "Alhambra"
+    consulta: "Alhambra, Granada, España"
+    direccion: "Calle Real de la Alhambra, s/n"
+    dia: 1
+    llegada: "09:00"
+    salida: "13:00"
+    categoria: "Monumento"
+    coste: 19
+    web: "https://www.alhambra-patronato.es"
+    como_llegar: "A pie desde la Plaza Nueva por la Cuesta de Gomérez (unos 25 minutos) o en autobús urbano."
+    notas:
+      - "Entrada reservada para la visita de mañana; llevar el DNI."
+      - "Calzado cómodo: hay bastante escalera y cuestas."
+      - "Reservar con antelación en la web oficial."
+
+  - id: mirador-san-nicolas
+    nombre: "Mirador de San Nicolás"
+    consulta: "Mirador de San Nicolás, Granada, España"
+    direccion: "Plaza Mirador de San Nicolás"
+    dia: 1
+    llegada: "13:45"
+    salida: "14:30"
+    categoria: "Mirador"
+    como_llegar: "Bajando por el Albaicín desde la Alhambra; seguir las indicaciones de la Plaza de San Nicolás."
+    notas:
+      - "Las mejores vistas de la Alhambra con Sierra Nevada al fondo."
+      - "Suele estar concurrido a mediodía; mejor ir con tiempo."
+
+  - id: catedral
+    nombre: "Catedral de Granada"
+    consulta: "Catedral de Granada, España"
+    direccion: "Plaza de las Pasiegas"
+    dia: 1
+    llegada: "15:00"
+    salida: "16:15"
+    categoria: "Monumento"
+    coste: 6
+    notas:
+      - "Visita a la Capilla Real y al interior de la catedral."
+      - "Entrada conjunta con la Capilla Real."
+
+  - id: san-jeronimo
+    nombre: "Monasterio de San Jerónimo"
+    consulta: "Monasterio de San Jerónimo, Granada, España"
+    direccion: "Calle Rector López Argüeta, 9"
+    dia: 2
+    llegada: "10:00"
+    salida: "11:15"
+    categoria: "Monumento"
+    coste: 5
+    notas:
+      - "Una de las iglesias renacentistas más impresionantes de la ciudad."
+      - "Entrada con audioguía incluida."
+
+  - id: parque-ciencias
+    nombre: "Parque de las Ciencias"
+    consulta: "Parque de las Ciencias, Granada, España"
+    direccion: "Avenida de las Ciencias, 7"
+    dia: 2
+    llegada: "12:00"
+    salida: "15:00"
+    categoria: "Museo"
+    coste: 8
+    web: "https://www.parqueciencias.com"
+    como_llegar: "A pie desde San Jerónimo por el centro o en autobús urbano hasta la parada del Parque de las Ciencias."
+    notas:
+      - "Reservar al menos dos horas para el Museo y el Mariposario."
+      - "Comer en la cafetería del parque o en los bares de la zona."
+
+dias:
+  - numero: 1
+    titulo: "Alhambra, Albaicín y centro histórico"
+    notas:
+      - "Reservar la Alhambra con al menos un mes de antelación."
+      - "Dejar la tarde libre para pasear por la Carrera del Darro."
+    alojamiento:
+      nombre: "Hotel Plaza Nueva"
+      direccion: "Plaza Nueva, 2, Granada"
+      notas:
+        - "Céntrico y a pie de todos los puntos del primer día."
+        - "Recepción 24 horas; guardan equipaje."
+
+  - numero: 2
+    titulo: "San Jerónimo y Parque de las Ciencias"
+    notas:
+      - "El Parque de las Ciencias cierra los lunes; confirmar horario antes de salir."
+      - "Si sobra tiempo, pasear por la ribera del Genil."
+
+presupuesto:
+  - concepto: "Entradas Alhambra"
+    importe: 19
+    categoria: "Entradas"
+    por_persona: true
+    nota: "Entrada general de mañana"
+  - concepto: "Entradas Parque de las Ciencias"
+    importe: 8
+    categoria: "Entradas"
+    por_persona: true
+  - concepto: "Comidas (2 días)"
+    importe: 70
+    categoria: "Comida"
+    nota: "Estimación para dos personas"
+  - concepto: "Alojamiento (1 noche)"
+    importe: 95
+    categoria: "Alojamiento"
+  - concepto: "Transporte local y extras"
+    importe: 12
+    categoria: "Transporte"
+
+notas:
+  - "Reservar la Alhambra y el Parque de las Ciencias con antelación."
+  - "Llevar calzado cómodo: Granada se disfruta caminando."
+  - "Botella de agua y protección solar, sobre todo en primavera y verano."
+  - "Confirmar horarios de apertura en las webs oficiales antes de viajar."
+
+checklist:
+  - "DNI o documentación en regla"
+  - "Reservas de la Alhambra y del hotel"
+  - "Cargador del móvil y batería externa"
+  - "Calzado cómodo y ropa por capas"
+  - "Botella de agua reutilizable"
+  - "Botiquín básico y protección solar"

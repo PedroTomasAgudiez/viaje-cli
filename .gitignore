@@ -1,0 +1,41 @@
+# Entornos y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Herramientas y pruebas
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Estado, caché y assets generados por viaje-cli
+.viaje/
+*.tmp
+/*.pdf
+/*.png
+/*.svg
+/viajes/
+/assets/
+/mapa*.png
+/mapa*.svg
+
+# Salidas locales que no deben subirse (las muestras de docs sí se conservan)
+!docs/ejemplos/**
+
+# Secretos y configuración local
+.env
+.env.*
+*.pem
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

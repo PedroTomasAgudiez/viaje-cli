@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "generado": "2026-12-31T22:15:52+00:00",
+  "titulo": "Granada en 2 días",
+  "subtitulo": "Dos días a pie por la ciudad nazarí",
+  "descripcion": "Una escapada de fin de semana para recorrer Granada sin prisas: la Alhambra, los miradores del Albaicín, el centro histórico y una mañana de ciencia junto al río Genil. Las distancias y tiempos se calculan automáticamente a pie entre paradas consecutivas.",
+  "zona": "Granada, España",
+  "estilo": "color",
+  "fechas": {
+    "inicio": "2027-04-10",
+    "fin": "2027-04-11"
+  },
+  "perfil": "a_pie",
+  "perfil_etiqueta": "A pie",
+  "viajeros": 2,
+  "moneda": "EUR",
+  "resumen": {
+    "dias": 2,
+    "paradas": 5,
+    "tramos": 3,
+    "tramos_calculados": 3,
+    "tramos_sin_ruta": 0,
+    "distancia_total_m": 5401.7,
+    "duracion_total_s": 4325.7,
+    "presupuesto_total": 231.0,
+    "presupuesto_por_persona": 115.5
+  },
+  "colores": {
+    "acento": "#D9480F",
+    "tinta": "#14213D",
+    "paleta": [
+      "#D9480F",
+      "#1971C2",
+      "#2B8A3E",
+      "#9C36B5",
+      "#C2255C",
+      "#0C8599",
+      "#5F3DC4",
+      "#A61E4D"
+    ],
+    "por_dia": {
+      "1": "#D9480F",
+      "2": "#1971C2"
+    }
+  },
+  "dias": [
+    {
+      "numero": 1,
+      "titulo": "Alhambra, Albaicín y centro histórico",
+      "fecha": "2027-04-10",
+      "color": "#D9480F",
+      "paradas": [
+        "alhambra",
+        "mirador-san-nicolas",
+        "catedral"
+      ],
+      "distancia_m": 2467.3,
+      "duracion_s": 1975.5,
+      "alojamiento": {
+        "nombre": "Hotel Plaza Nueva",
+        "direccion": "Plaza Nueva, 2, Granada",
+        "notas": [
+          "Céntrico y a pie de todos los puntos del primer día.",
+          "Recepción 24 horas; guardan equipaje."
+        ]
+      },
+      "notas": [
+        "Reservar la Alhambra con al menos un mes de antelación.",
+        "Dejar la tarde libre para pasear por la Carrera del Darro."
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "San Jerónimo y Parque de las Ciencias",
+      "fecha": "2027-04-11",
+      "color": "#1971C2",
+      "paradas": [
+        "san-jeronimo",
+        "parque-ciencias"
+      ],
+      "distancia_m": 2934.4,
+      "duracion_s": 2350.2,
+      "alojamiento": null,
+      "notas": [
+        "El Parque de las Ciencias cierra los lunes; confirmar horario antes de salir.",
+        "Si sobra tiempo, pasear por la ribera del Genil."
+      ]
+    }
+  ],
+  "paradas": [
+    {
+      "id": "alhambra",
+      "indice": 1,
+      "nombre": "Alhambra",
+      "dia": 1,
+      "lat": 37.176055,
+      "lon": -3.58811,
+      "direccion": "Calle Real de la Alhambra, s/n",
+      "direccion_geocodificada": "Alhambra, Placeta del Moral, La Antequeruela, San Matías - Realejo, Centro, Granada, Comarca de la Vega de Granada, Granada, Andalucía, 18009, España",
+      "consulta": "Alhambra, Granada, España",
+      "fuente": "cache",
+      "llegada": "09:00",
+      "salida": "13:00",
+      "horario": "09:00 – 13:00",
+      "categoria": "Monumento",
+      "coste": 19.0,
+      "web": "https://www.alhambra-patronato.es",
+      "como_llegar": "A pie desde la Plaza Nueva por la Cuesta de Gomérez (unos 25 minutos) o en autobús urbano.",
+      "notas": [
+        "Entrada reservada para la visita de mañana; llevar el DNI.",
+        "Calzado cómodo: hay bastante escalera y cuestas.",
+        "Reservar con antelación en la web oficial."
+      ],
+      "enlaces": {
+        "osm": "https://www.openstreetmap.org/?mlat=37.176055&mlon=-3.588110#map=17/37.176055/-3.588110",
+        "google_maps": "https://www.google.com/maps/search/?api=1&query=37.176055%2C-3.588110"
+      },
+      "color": "#D9480F"
+    },
+    {
+      "id": "mirador-san-nicolas",
+      "indice": 2,
+      "nombre": "Mirador de San Nicolás",
+      "dia": 1,
+      "lat": 37.181041,
+      "lon": -3.592662,
+      "direccion": "Plaza Mirador de San Nicolás",
+      "direccion_geocodificada": "Mirador de San Nicolás, Plaza Mirador de San Nicolás, Albaicín Alto, Albaicín, Granada, Comarca de la Vega de Granada, Granada, Andalucía, 18010, España",
+      "consulta": "Mirador de San Nicolás, Granada, España",
+      "fuente": "cache",
+      "llegada": "13:45",
+      "salida": "14:30",
+      "horario": "13:45 – 14:30",
+      "categoria": "Mirador",
+      "coste": null,
+      "web": null,
+      "como_llegar": "Bajando por el Albaicín desde la Alhambra; seguir las indicaciones de la Plaza de San Nicolás.",
+      "notas": [
+        "Las mejores vistas de la Alhambra con Sierra Nevada al fondo.",
+        "Suele estar concurrido a mediodía; mejor ir con tiempo."
+      ],
+      "enlaces": {
+        "osm": "https://www.openstreetmap.org/?mlat=37.181041&mlon=-3.592662#map=17/37.181041/-3.592662",
+        "google_maps": "https://www.google.com/maps/search/?api=1&query=37.181041%2C-3.592662"
+      },
+      "color": "#D9480F"
+    },
+    {
+      "id": "catedral",
+      "indice": 3,
+      "nombre": "Catedral de Granada",
+      "dia": 1,
+      "lat": 37.17646,
+      "lon": -3.599214,
+      "direccion": "Plaza de las Pasiegas",
+      "direccion_geocodificada": "Catedral de Granada, Plaza de las Pasiegas, Sagrario, Centro - Sagrario, Centro, Granada, Comarca de la Vega de Granada, Granada, Andalucía, 18001, España",
+      "consulta": "Catedral de Granada, España",
+      "fuente": "cache",
+      "llegada": "15:00",
+      "salida": "16:15",
+      "horario": "15:00 – 16:15",
+      "categoria": "Monumento",
+      "coste": 6.0,
+      "web": null,
+      "como_llegar": null,
+      "notas": [
+        "Visita a la Capilla Real y al interior de la catedral.",
+        "Entrada conjunta con la Capilla Real."
+      ],
+      "enlaces": {
+        "osm": "https://www.openstreetmap.org/?mlat=37.176460&mlon=-3.599214#map=17/37.176460/-3.599214",
+        "google_maps": "https://www.google.com/maps/search/?api=1&query=37.176460%2C-3.599214"
+      },
+      "color": "#D9480F"
+    },
+    {
+      "id": "san-jeronimo",
+      "indice": 4,
+      "nombre": "Monasterio de San Jerónimo",
+      "dia": 2,
+      "lat": 37.179174,
+      "lon": -3.604618,
+      "direccion": "Calle Rector López Argüeta, 9",
+      "direccion_geocodificada": "Monasterio de San Jerónimo, Calle Compás de San Jerónimo, Barrio de la Duquesa, Centro - Sagrario, Centro, Granada, Comarca de la Vega de Granada, Granada, Andalucía, 18001, España",
+      "consulta": "Monasterio de San Jerónimo, Granada, España",
+      "fuente": "cache",
+      "llegada": "10:00",
+      "salida": "11:15",
+      "horario": "10:00 – 11:15",
+      "categoria": "Monumento",
+      "coste": 5.0,
+      "web": null,
+      "como_llegar": null,
+      "notas": [
+        "Una de las iglesias renacentistas más impresionantes de la ciudad.",
+        "Entrada con audioguía incluida."
+      ],
+      "enlaces": {
+        "osm": "https://www.openstreetmap.org/?mlat=37.179174&mlon=-3.604618#map=17/37.179174/-3.604618",
+        "google_maps": "https://www.google.com/maps/search/?api=1&query=37.179174%2C-3.604618"
+      },
+      "color": "#1971C2"
+    },
+    {
+      "id": "parque-ciencias",
+      "indice": 5,
+      "nombre": "Parque de las Ciencias",
+      "dia": 2,
+      "lat": 37.162701,
+      "lon": -3.605758,
+      "direccion": "Avenida de las Ciencias, 7",
+      "direccion_geocodificada": "Parque de las Ciencias, Avenida de la Ciencia, Fígares, Ronda, Granada, Comarca de la Vega de Granada, Granada, Andalucía, 18006, España",
+      "consulta": "Parque de las Ciencias, Granada, España",
+      "fuente": "cache",
+      "llegada": "12:00",
+      "salida": "15:00",
+      "horario": "12:00 – 15:00",
+      "categoria": "Museo",
+      "coste": 8.0,
+      "web": "https://www.parqueciencias.com",
+      "como_llegar": "A pie desde San Jerónimo por el centro o en autobús urbano hasta la parada del Parque de las Ciencias.",
+      "notas": [
+        "Reservar al menos dos horas para el Museo y el Mariposario.",
+        "Comer en la cafetería del parque o en los bares de la zona."
+      ],
+      "enlaces": {
+        "osm": "https://www.openstreetmap.org/?mlat=37.162701&mlon=-3.605758#map=17/37.162701/-3.605758",
+        "google_maps": "https://www.google.com/maps/search/?api=1&query=37.162701%2C-3.605758"
+      },
+      "color": "#1971C2"
+    }
+  ],
+  "tramos": [
+    {
+      "dia": 1,
+      "desde": "alhambra",
+      "hasta": "mirador-san-nicolas",
+      "desde_indice": 1,
+      "hasta_indice": 2,
+      "desde_nombre": "Alhambra",
+      "hasta_nombre": "Mirador de San Nicolás",
+      "perfil": "a_pie",
+      "estado": "ok",
+      "distancia_m": 1484.5,
+      "duracion_s": 1187.4,
+      "aviso": null,
+      "fuente": "cache",
+      "puntos_geometria": 35,
+      "enlaces": {
+        "osm": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=37.176055%2C-3.588110%3B37.181041%2C-3.592662",
+        "google_maps": "https://www.google.com/maps/dir/?api=1&origin=37.176055%2C-3.588110&destination=37.181041%2C-3.592662&travelmode=walking"
+      }
+    },
+    {
+      "dia": 1,
+      "desde": "mirador-san-nicolas",
+      "hasta": "catedral",
+      "desde_indice": 2,
+      "hasta_indice": 3,
+      "desde_nombre": "Mirador de San Nicolás",
+      "hasta_nombre": "Catedral de Granada",
+      "perfil": "a_pie",
+      "estado": "ok",
+      "distancia_m": 982.8,
+      "duracion_s": 788.1,
+      "aviso": null,
+      "fuente": "cache",
+      "puntos_geometria": 21,
+      "enlaces": {
+        "osm": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=37.181041%2C-3.592662%3B37.176460%2C-3.599214",
+        "google_maps": "https://www.google.com/maps/dir/?api=1&origin=37.181041%2C-3.592662&destination=37.176460%2C-3.599214&travelmode=walking"
+      }
+    },
+    {
+      "dia": 2,
+      "desde": "san-jeronimo",
+      "hasta": "parque-ciencias",
+      "desde_indice": 4,
+      "hasta_indice": 5,
+      "desde_nombre": "Monasterio de San Jerónimo",
+      "hasta_nombre": "Parque de las Ciencias",
+      "perfil": "a_pie",
+      "estado": "ok",
+      "distancia_m": 2934.4,
+      "duracion_s": 2350.2,
+      "aviso": null,
+      "fuente": "cache",
+      "puntos_geometria": 46,
+      "enlaces": {
+        "osm": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=37.179174%2C-3.604618%3B37.162701%2C-3.605758",
+        "google_maps": "https://www.google.com/maps/dir/?api=1&origin=37.179174%2C-3.604618&destination=37.162701%2C-3.605758&travelmode=walking"
+      }
+    }
+  ],
+  "presupuesto": {
+    "gastos": [
+      {
+        "concepto": "Entradas Alhambra",
+        "importe": 19.0,
+        "importe_total": 38.0,
+        "categoria": "Entradas",
+        "nota": "Entrada general de mañana",
+        "por_persona": true
+      },
+      {
+        "concepto": "Entradas Parque de las Ciencias",
+        "importe": 8.0,
+        "importe_total": 16.0,
+        "categoria": "Entradas",
+        "nota": null,
+        "por_persona": true
+      },
+      {
+        "concepto": "Comidas (2 días)",
+        "importe": 70.0,
+        "importe_total": 70.0,
+        "categoria": "Comida",
+        "nota": "Estimación para dos personas",
+        "por_persona": false
+      },
+      {
+        "concepto": "Alojamiento (1 noche)",
+        "importe": 95.0,
+        "importe_total": 95.0,
+        "categoria": "Alojamiento",
+        "nota": null,
+        "por_persona": false
+      },
+      {
+        "concepto": "Transporte local y extras",
+        "importe": 12.0,
+        "importe_total": 12.0,
+        "categoria": "Transporte",
+        "nota": null,
+        "por_persona": false
+      }
+    ],
+    "por_categoria": {
+      "Entradas": 54.0,
+      "Comida": 70.0,
+      "Alojamiento": 95.0,
+      "Transporte": 12.0
+    },
+    "total": 231.0,
+    "por_persona": 115.5
+  },
+  "notas": [
+    "Reservar la Alhambra y el Parque de las Ciencias con antelación.",
+    "Llevar calzado cómodo: Granada se disfruta caminando.",
+    "Botella de agua y protección solar, sobre todo en primavera y verano.",
+    "Confirmar horarios de apertura en las webs oficiales antes de viajar."
+  ],
+  "checklist": [
+    "DNI o documentación en regla",
+    "Reservas de la Alhambra y del hotel",
+    "Cargador del móvil y batería externa",
+    "Calzado cómodo y ropa por capas",
+    "Botella de agua reutilizable",
+    "Botiquín básico y protección solar"
+  ],
+  "atribucion": {
+    "mapas": "© OpenStreetMap contributors",
+    "rutas": "OSRM / OpenStreetMap",
+    "geocodificacion": "Nominatim / OpenStreetMap",
+    "licencia_datos": "OpenStreetMap contributors, ODbL 1.0"
+  }
+}

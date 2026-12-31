@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Ruta del viaje" class="ruta-transparente" data-atribucion="Rutas y datos © OpenStreetMap contributors (ODbL)">
+<desc>Ruta vectorial transparente del viaje. Datos de rutas: OSRM / OpenStreetMap; atribución requerida: © OpenStreetMap contributors.</desc>
+<g class="ruta" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="1058.7,624.9 1031.7,660.5 1040,677.1 982.1,638 974.6,643.2 946.8,631.3 925.8,633.1 888.9,621.7 830.3,627 788.8,619.6 789.7,608.2 757.8,595.2 754.7,580.3 758.3,563.9 727.7,531.7 755,514.5 753.1,498.1 762,486.8 755.4,481.4 801.4,440.5 798,432.7 804.3,430.9 784.4,371.6 790.5,371.1 791.1,350.5 796,350.5 797.9,339.4 824.8,345.4 827.1,338.8 834.3,337.1 834.1,324.7 841.9,322.9 834.5,325.6 835.2,335.2 846.6,333.3" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="15"/>
+<polyline points="846.6,333.3 835.2,335.2 834.5,325.6 840.8,323 834.1,324.7 834.3,337.1 827.1,338.8 824.8,345.4 797.9,339.4 796,350.5 791.1,350.5 790.5,371.1 784.4,371.6 791.3,394.2 747.8,425.3 733.7,474.8 680.6,507.7 681,511.7 579,541.8 547.3,567.6 541.3,601.2" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="15"/>
+<polyline points="1058.7,624.9 1031.7,660.5 1040,677.1 982.1,638 974.6,643.2 946.8,631.3 925.8,633.1 888.9,621.7 830.3,627 788.8,619.6 789.7,608.2 757.8,595.2 754.7,580.3 758.3,563.9 727.7,531.7 755,514.5 753.1,498.1 762,486.8 755.4,481.4 801.4,440.5 798,432.7 804.3,430.9 784.4,371.6 790.5,371.1 791.1,350.5 796,350.5 797.9,339.4 824.8,345.4 827.1,338.8 834.3,337.1 834.1,324.7 841.9,322.9 834.5,325.6 835.2,335.2 846.6,333.3" stroke="#D9480F" stroke-width="8"/>
+<polyline points="846.6,333.3 835.2,335.2 834.5,325.6 840.8,323 834.1,324.7 834.3,337.1 827.1,338.8 824.8,345.4 797.9,339.4 796,350.5 791.1,350.5 790.5,371.1 784.4,371.6 791.3,394.2 747.8,425.3 733.7,474.8 680.6,507.7 681,511.7 579,541.8 547.3,567.6 541.3,601.2" stroke="#D9480F" stroke-width="8"/>
+</g>
+<g class="paradas">
+<g>
+<circle cx="1060.7" cy="628.9" r="24" fill="#0F172A" fill-opacity="0.3"/>
+<circle cx="1058.7" cy="624.9" r="24" fill="#FFFFFF"/>
+<circle cx="1058.7" cy="624.9" r="20" fill="#D9480F"/>
+<text x="1058.7" y="624.9" text-anchor="middle" dy="0.35em" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-weight="700" font-size="25.4" fill="#FFFFFF">1</text>
+</g>
+<g>
+<circle cx="848.6" cy="337.3" r="24" fill="#0F172A" fill-opacity="0.3"/>
+<circle cx="846.6" cy="333.3" r="24" fill="#FFFFFF"/>
+<circle cx="846.6" cy="333.3" r="20" fill="#D9480F"/>
+<text x="846.6" y="333.3" text-anchor="middle" dy="0.35em" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-weight="700" font-size="25.4" fill="#FFFFFF">2</text>
+</g>
+<g>
+<circle cx="543.3" cy="605.2" r="24" fill="#0F172A" fill-opacity="0.3"/>
+<circle cx="541.3" cy="601.2" r="24" fill="#FFFFFF"/>
+<circle cx="541.3" cy="601.2" r="20" fill="#D9480F"/>
+<text x="541.3" y="601.2" text-anchor="middle" dy="0.35em" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-weight="700" font-size="25.4" fill="#FFFFFF">3</text>
+</g>
+</g>
+</svg>

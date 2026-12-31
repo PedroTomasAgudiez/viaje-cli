@@ -1,0 +1,263 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Datos de viaje para viaje-cli",
+  "description": "Esquema del archivo viaje.yaml que consume la CLI `viaje` para generar assets (mapas, rutas y datos). La planificación del viaje y la maquetación del PDF no forman parte de esta herramienta. La validación real añade comprobaciones de coherencia (ids únicos, fechas dentro del rango, referencias entre días y paradas).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["titulo", "paradas"],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1,
+      "default": 1,
+      "description": "Versión del formato. Usa 1."
+    },
+    "titulo": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Título del viaje; se incluye en datos.json, en el manifiesto de assets y en el nombre de archivos si se usa como referencia."
+    },
+    "subtitulo": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "string"
+    },
+    "zona": {
+      "type": "string",
+      "description": "Contexto geográfico que se añade al nombre de las paradas sin `consulta` ni coordenadas (por ejemplo, «Granada, España»)."
+    },
+    "fechas": {
+      "$ref": "#/$defs/fechas"
+    },
+    "perfil": {
+      "type": "string",
+      "enum": ["coche", "a_pie", "bici"],
+      "default": "coche",
+      "description": "Medio de transporte usado para calcular las rutas entre paradas consecutivas de cada día."
+    },
+    "viajeros": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1,
+      "description": "Número de viajeros; se usa para los totales de presupuesto exportados en datos.json."
+    },
+    "moneda": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{3}$",
+      "default": "EUR",
+      "description": "Código ISO 4217 de la moneda (EUR, USD, GBP...)."
+    },
+    "paradas": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/parada"
+      }
+    },
+    "dias": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dia"
+      },
+      "description": "Metadatos opcionales de cada día. Si faltan, se crean automáticamente a partir del campo `dia` de las paradas."
+    },
+    "presupuesto": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/gasto"
+      },
+      "description": "Opcional. No es un asset en sí, pero se exporta calculado en datos.json para que la IA lo use al maquetar."
+    },
+    "notas": {
+      "$ref": "#/$defs/textos",
+      "description": "Notas generales del viaje; se exportan tal cual en datos.json."
+    },
+    "checklist": {
+      "$ref": "#/$defs/textos",
+      "description": "Lista de comprobación; se exporta tal cual en datos.json."
+    }
+  },
+  "$defs": {
+    "textos": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "fechas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["inicio", "fin"],
+      "properties": {
+        "inicio": {
+          "type": "string",
+          "format": "date",
+          "description": "Fecha de inicio en formato AAAA-MM-DD."
+        },
+        "fin": {
+          "type": "string",
+          "format": "date",
+          "description": "Fecha de fin en formato AAAA-MM-DD; debe ser igual o posterior a `inicio`."
+        }
+      }
+    },
+    "parada": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nombre"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$",
+          "description": "Identificador único en minúsculas. Si se omite, se genera automáticamente (parada-1, parada-2...)."
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "consulta": {
+          "type": "string",
+          "description": "Consulta para Nominatim (incluye ciudad y país). Si hay `lat` y `lon`, no se usa."
+        },
+        "direccion": {
+          "type": "string",
+          "description": "Dirección corta para mostrar. Si se omite y la parada se geocodifica, datos.json incluye la dirección devuelta por Nominatim en `direccion_geocodificada`."
+        },
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90,
+          "description": "Latitud en grados decimales; requiere `lon`."
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180,
+          "description": "Longitud en grados decimales; requiere `lat`."
+        },
+        "dia": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 1,
+          "description": "Número de día al que pertenece la parada. El orden de visita dentro del día es el orden del array `paradas`."
+        },
+        "llegada": {
+          "type": "string",
+          "pattern": "^([01]?\\d|2[0-3]):[0-5]\\d$",
+          "description": "Hora de llegada en formato HH:MM. Escríbela entre comillas en YAML."
+        },
+        "salida": {
+          "type": "string",
+          "pattern": "^([01]?\\d|2[0-3]):[0-5]\\d$",
+          "description": "Hora de salida en formato HH:MM. Escríbela entre comillas en YAML."
+        },
+        "notas": {
+          "$ref": "#/$defs/textos"
+        },
+        "como_llegar": {
+          "type": "string"
+        },
+        "web": {
+          "type": "string"
+        },
+        "coste": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Coste orientativo de la visita (informativo; no se suma automáticamente al presupuesto)."
+        },
+        "categoria": {
+          "type": "string",
+          "description": "Etiqueta breve: Monumento, Museo, Mirador, Restaurante..."
+        }
+      },
+      "dependentRequired": {
+        "lat": ["lon"],
+        "lon": ["lat"]
+      }
+    },
+    "dia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["numero"],
+      "properties": {
+        "numero": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "fecha": {
+          "type": "string",
+          "format": "date",
+          "description": "Fecha del día. Si se omite y el viaje tiene `fechas.inicio`, se calcula como inicio + (numero - 1) días."
+        },
+        "notas": {
+          "$ref": "#/$defs/textos"
+        },
+        "alojamiento": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "$ref": "#/$defs/alojamiento"
+            }
+          ]
+        }
+      }
+    },
+    "alojamiento": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nombre"],
+      "properties": {
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "direccion": {
+          "type": "string"
+        },
+        "notas": {
+          "$ref": "#/$defs/textos"
+        }
+      }
+    },
+    "gasto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["concepto", "importe"],
+      "properties": {
+        "concepto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "importe": {
+          "type": "number",
+          "description": "Importe en la moneda del viaje. Si `por_persona` es true, se multiplica por `viajeros`."
+        },
+        "categoria": {
+          "type": "string",
+          "default": "General"
+        },
+        "nota": {
+          "type": "string"
+        },
+        "por_persona": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    }
+  }
+}
