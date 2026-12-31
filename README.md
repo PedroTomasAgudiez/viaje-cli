@@ -1,5 +1,9 @@
 # viaje-cli
 
+[![CI](https://github.com/PedroTomasAgudiez/viaje-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/PedroTomasAgudiez/viaje-cli/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](pyproject.toml)
+
 **Assets para planes de viaje: mapas, rutas y datos listos para que la IA (o tú) maquete el PDF.**
 
 `viaje-cli` no diseña el viaje ni monta el PDF. Tú o tu agente de IA decidís el itinerario, el diseño y la maquetación; la herramienta convierte los datos del viaje en un **kit de assets** que podéis incrustar en HTML/CSS, LaTeX, InDesign o cualquier otra herramienta:

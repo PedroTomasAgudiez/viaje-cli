@@ -34,6 +34,11 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
 
+[project.urls]
+Homepage = "https://github.com/PedroTomasAgudiez/viaje-cli"
+Repository = "https://github.com/PedroTomasAgudiez/viaje-cli"
+Issues = "https://github.com/PedroTomasAgudiez/viaje-cli/issues"
+
 [project.scripts]
 viaje = "viaje.cli:main"
 
